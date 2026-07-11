@@ -37,12 +37,12 @@
         <div class="info">
           <div><span class="user">ashutosh</span><span class="sep">@</span><span class="user">yadav</span></div>
           <div class="sep">————————————————————————————————————————————————————————————</div>
-          <div><span class="label">Role: </span><span class="dots">.................. </span><span class="val">MECM / Intune Administrator</span></div>
+          <div><span class="label">Role: </span><span class="dots">.................. </span><span class="val">ServiceNow Developer | Ex-Intune Admin</span></div>
           <div><span class="label">Company: </span><span class="dots">............... </span><span class="val">HCL Technologies Ltd</span></div>
           <div><span class="label">Exp: </span><span class="dots">..................... </span><span class="val">2.5 years</span></div>
           <div><span class="label">Host: </span><span class="dots">.................... </span><span class="val">Lucknow, India</span></div>
           <div><span class="label">Degree: </span><span class="dots">................ </span><span class="val">B.Sc.(Hons) DS &amp; AI, IIT Guwahati</span></div>
-          <div><span class="label">CGPA: </span><span class="dots">.................... </span><span class="val">8.5</span></div>
+          <div><span class="label">Focus: </span><span class="dots">.................. </span><span class="val">Automation &amp; Business Transformation</span></div>
           <div><span class="label">Focus: </span><span class="dots">.................. </span><span class="val">Deep Learning &amp; Computer Vision</span></div>
           <br/>
           <div class="sep">————————————————————————————————————————————————————————————</div>
@@ -50,7 +50,7 @@
           <div><span class="label">ML/AI: </span><span class="dots">.................. </span><span class="val">PyTorch, TensorFlow, OpenCV</span></div>
           <div><span class="label">Models: </span><span class="dots">................. </span><span class="val">DenseNet-121, ResNet, BERT</span></div>
           <div><span class="label">Cloud: </span><span class="dots">.................. </span><span class="val">Microsoft Azure, Azure AI</span></div>
-          <div><span class="label">Endpoint: </span><span class="dots">.............. </span><span class="val">MECM, Intune, Autopilot, AD</span></div>
+          <div><span class="label">Endpoint: </span><span class="dots">.............. </span><span class="val">ServiceNow, MECM, Intune, Autopilot</span></div>
           <div><span class="label">Tools: </span><span class="dots">.................. </span><span class="val">Git, VS Code, LaTeX, VMware</span></div>
         </div>
 
@@ -61,7 +61,7 @@
             <div class="contact-col">
               <div><span class="dim">— </span><span class="section-header">Contact</span><span class="dim"> ————————————————————————————————</span></div>
               <br/>
-              <div><span class="label">Email: </span><span class="dots">......... </span><span class="val">ashutosh-yadav@hcltech.com</span></div>
+              <div><span class="label">Email: </span><span class="dots">......... </span><span class="val">ay346285@gmail.com</span></div>
               <div><span class="label">LinkedIn: </span><span class="dots">...... </span><span class="val">linkedin.com/in/ashutosh0001</span></div>
               <div><span class="label">GitHub: </span><span class="dots">........ </span><span class="val">github.com/Ashutosh-yadav0001</span></div>
               <div><span class="label">Portfolio: </span><span class="dots">..... </span><span class="val">ashutosh-yadav0001.github.io</span></div>

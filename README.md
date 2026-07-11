@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ashutosh0001/"><img src="https://img.shields.io/badge/-ashutosh0001-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://ashutosh-yadav0001.github.io/my_portfolio/"><img src="https://img.shields.io/badge/-Portfolio-4fd1c5?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:ashutosh-yadav@hcltech.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:ay346285@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">
