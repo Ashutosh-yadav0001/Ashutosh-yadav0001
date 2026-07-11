@@ -1,4 +1,4 @@
-<svg fill="none" viewBox="0 0 940 560" width="940" height="560" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" viewBox="0 0 940 500" width="940" height="500" xmlns="http://www.w3.org/2000/svg">
   <foreignObject width="100%" height="100%">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>
@@ -13,18 +13,10 @@
           line-height: 1.5;
           color: #c9d1d9;
           width: 940px;
-          height: 560px;
+          height: 500px;
           overflow: hidden;
         }
-        .neofetch { display: flex; gap: 24px; }
-        .ascii-art { 
-          color: #6e7681; 
-          font-size: 11px; 
-          line-height: 1.35;
-          white-space: pre;
-          flex-shrink: 0;
-        }
-        .info { flex: 1; font-size: 12.5px; line-height: 1.6; }
+        .info { font-size: 12.5px; line-height: 1.6; }
         .user { color: #4fd1c5; font-weight: bold; }
         .sep { color: #4fd1c5; }
         .label { color: #4fd1c5; font-weight: bold; }
@@ -41,47 +33,25 @@
         .prompt { margin-top: 16px; }
       </style>
       <div class="terminal">
-        <div class="neofetch">
-          <!-- ASCII ART -->
-          <div class="ascii-art">***+**#*=+*++++++*****+==-:===+++++++++
-******##++++++++++++++=++===-=+++++++++
-########*=+++++++++=::::-==+--=======--
-########*=------::.       .---======*#=
-########*=++++=.   .---:.   :=++++==--=
-#########=====-  .+*###**+=: :===-+#+-==
-#########=-====..**+==++==+#::=++--==-+=
-#########====-=-=#+--=#*--=#*-=*++====#%
-*********=::-=-++##*++==+++#*==*+++==-+*
-#####****+::-++*++*--=---:-+**+@@#+==+#@
-*********+-==+*===--=+==+=-+##+#+=-++=+#
-*********+=+===--+=......:=***:.  .===*=-
-**********+*+===--*#=---==:+*--:::-=--=*-
-*****++++===------:*@*==-:-*+-----==--=*+
-***+=----------:::::*##*=+%*:-::-:-:-----
-**+=---::-:::--:::::=%#%%%#%+:-:::-:.::..
-*+=--:::.:..:::::::::#%%#%%%#-:::  ..::..
-==--:::....::::::.::.=%##%%#%+:::..:..:..
-</div>
-          <!-- INFO -->
-          <div class="info">
-            <div><span class="user">ashutosh</span><span class="sep">@</span><span class="user">yadav</span></div>
-            <div class="sep">————————————————————————————————————</div>
-            <div><span class="label">Role: </span><span class="dots">.............. </span><span class="val">MECM / Intune Administrator</span></div>
-            <div><span class="label">Company: </span><span class="dots">........... </span><span class="val">HCL Technologies Ltd</span></div>
-            <div><span class="label">Exp: </span><span class="dots">................. </span><span class="val">2.5 years</span></div>
-            <div><span class="label">Host: </span><span class="dots">................ </span><span class="val">Lucknow, India</span></div>
-            <div><span class="label">Degree: </span><span class="dots">............ </span><span class="val">B.Sc.(Hons) DS &amp; AI, IIT Guwahati</span></div>
-            <div><span class="label">CGPA: </span><span class="dots">................ </span><span class="val">8.5</span></div>
-            <div><span class="label">Focus: </span><span class="dots">.............. </span><span class="val">Deep Learning &amp; Computer Vision</span></div>
-            <br/>
-            <div class="sep">————————————————————————————————————</div>
-            <div><span class="label">Languages: </span><span class="dots">........ </span><span class="val">Python, SQL, C, R, PowerShell</span></div>
-            <div><span class="label">ML/AI: </span><span class="dots">.............. </span><span class="val">PyTorch, TensorFlow, OpenCV</span></div>
-            <div><span class="label">Models: </span><span class="dots">............. </span><span class="val">DenseNet-121, ResNet, BERT</span></div>
-            <div><span class="label">Cloud: </span><span class="dots">.............. </span><span class="val">Microsoft Azure, Azure AI</span></div>
-            <div><span class="label">Endpoint: </span><span class="dots">.......... </span><span class="val">MECM, Intune, Autopilot, AD</span></div>
-            <div><span class="label">Tools: </span><span class="dots">.............. </span><span class="val">Git, VS Code, LaTeX, VMware</span></div>
-          </div>
+        <!-- INFO -->
+        <div class="info">
+          <div><span class="user">ashutosh</span><span class="sep">@</span><span class="user">yadav</span></div>
+          <div class="sep">————————————————————————————————————————————————————————————</div>
+          <div><span class="label">Role: </span><span class="dots">.................. </span><span class="val">MECM / Intune Administrator</span></div>
+          <div><span class="label">Company: </span><span class="dots">............... </span><span class="val">HCL Technologies Ltd</span></div>
+          <div><span class="label">Exp: </span><span class="dots">..................... </span><span class="val">2.5 years</span></div>
+          <div><span class="label">Host: </span><span class="dots">.................... </span><span class="val">Lucknow, India</span></div>
+          <div><span class="label">Degree: </span><span class="dots">................ </span><span class="val">B.Sc.(Hons) DS &amp; AI, IIT Guwahati</span></div>
+          <div><span class="label">CGPA: </span><span class="dots">.................... </span><span class="val">8.5</span></div>
+          <div><span class="label">Focus: </span><span class="dots">.................. </span><span class="val">Deep Learning &amp; Computer Vision</span></div>
+          <br/>
+          <div class="sep">————————————————————————————————————————————————————————————</div>
+          <div><span class="label">Languages: </span><span class="dots">............ </span><span class="val">Python, SQL, C, R, PowerShell</span></div>
+          <div><span class="label">ML/AI: </span><span class="dots">.................. </span><span class="val">PyTorch, TensorFlow, OpenCV</span></div>
+          <div><span class="label">Models: </span><span class="dots">................. </span><span class="val">DenseNet-121, ResNet, BERT</span></div>
+          <div><span class="label">Cloud: </span><span class="dots">.................. </span><span class="val">Microsoft Azure, Azure AI</span></div>
+          <div><span class="label">Endpoint: </span><span class="dots">.............. </span><span class="val">MECM, Intune, Autopilot, AD</span></div>
+          <div><span class="label">Tools: </span><span class="dots">.................. </span><span class="val">Git, VS Code, LaTeX, VMware</span></div>
         </div>
 
         <!-- BOTTOM SECTIONS -->
