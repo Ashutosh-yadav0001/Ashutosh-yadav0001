@@ -1,168 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="580" viewBox="0 0 940 580">
-  <style>
-    .bg { fill: #0d1117; }
-    .border { fill: none; stroke: #21262d; stroke-width: 1; }
-    .ascii { fill: #6e7681; font-family: 'Courier New', Consolas, monospace; font-size: 11.5px; }
-    .user { fill: #4fd1c5; font-family: 'Courier New', Consolas, monospace; font-size: 13px; font-weight: bold; }
-    .sep { fill: #4fd1c5; font-family: 'Courier New', Consolas, monospace; font-size: 13px; }
-    .label { fill: #4fd1c5; font-family: 'Courier New', Consolas, monospace; font-size: 12.5px; font-weight: bold; }
-    .dots { fill: #484f58; font-family: 'Courier New', Consolas, monospace; font-size: 12.5px; }
-    .value { fill: #c9d1d9; font-family: 'Courier New', Consolas, monospace; font-size: 12.5px; }
-    .section { fill: #f0883e; font-family: 'Courier New', Consolas, monospace; font-size: 12.5px; font-weight: bold; }
-    .green { fill: #3fb950; font-family: 'Courier New', Consolas, monospace; font-size: 12.5px; }
-    .dim { fill: #484f58; font-family: 'Courier New', Consolas, monospace; font-size: 12.5px; }
-    .prompt-user { fill: #4fd1c5; font-family: 'Courier New', Consolas, monospace; font-size: 12.5px; font-weight: bold; }
-    .prompt-text { fill: #c9d1d9; font-family: 'Courier New', Consolas, monospace; font-size: 12.5px; }
-  </style>
+<svg fill="none" viewBox="0 0 940 560" width="940" height="560" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .terminal {
+          background: #0d1117;
+          border: 1px solid #21262d;
+          border-radius: 6px;
+          padding: 20px 24px;
+          font-family: 'Courier New', Consolas, 'Liberation Mono', monospace;
+          font-size: 13px;
+          line-height: 1.5;
+          color: #c9d1d9;
+          width: 940px;
+          height: 560px;
+          overflow: hidden;
+        }
+        .neofetch { display: flex; gap: 24px; }
+        .ascii-art { 
+          color: #6e7681; 
+          font-size: 11px; 
+          line-height: 1.35;
+          white-space: pre;
+          flex-shrink: 0;
+        }
+        .info { flex: 1; font-size: 12.5px; line-height: 1.6; }
+        .user { color: #4fd1c5; font-weight: bold; }
+        .sep { color: #4fd1c5; }
+        .label { color: #4fd1c5; font-weight: bold; }
+        .dots { color: #484f58; }
+        .val { color: #c9d1d9; }
+        .section-header { color: #f0883e; font-weight: bold; }
+        .dim { color: #484f58; }
+        .green { color: #3fb950; }
+        .bottom { margin-top: 14px; }
+        .contact-grid { display: flex; gap: 40px; margin-top: 12px; }
+        .contact-col { flex: 1; }
+        .palette { display: flex; gap: 4px; margin-top: 14px; }
+        .palette-box { width: 26px; height: 13px; border-radius: 2px; }
+        .prompt { margin-top: 16px; }
+      </style>
+      <div class="terminal">
+        <div class="neofetch">
+          <!-- ASCII ART -->
+          <div class="ascii-art">***+**#*=+*++++++*****+==-:===+++++++++
+******##++++++++++++++=++===-=+++++++++
+########*=+++++++++=::::-==+--=======--
+########*=------::.       .---======*#=
+########*=++++=.   .---:.   :=++++==--=
+#########=====-  .+*###**+=: :===-+#+-==
+#########=-====..**+==++==+#::=++--==-+=
+#########====-=-=#+--=#*--=#*-=*++====#%
+*********=::-=-++##*++==+++#*==*+++==-+*
+#####****+::-++*++*--=---:-+**+@@#+==+#@
+*********+-==+*===--=+==+=-+##+#+=-++=+#
+*********+=+===--+=......:=***:.  .===*=-
+**********+*+===--*#=---==:+*--:::-=--=*-
+*****++++===------:*@*==-:-*+-----==--=*+
+***+=----------:::::*##*=+%*:-::-:-:-----
+**+=---::-:::--:::::=%#%%%#%+:-:::-:.::..
+*+=--:::.:..:::::::::#%%#%%%#-:::  ..::..
+==--:::....::::::.::.=%##%%#%+:::..:..:..
+</div>
+          <!-- INFO -->
+          <div class="info">
+            <div><span class="user">ashutosh</span><span class="sep">@</span><span class="user">yadav</span></div>
+            <div class="sep">————————————————————————————————————</div>
+            <div><span class="label">Role: </span><span class="dots">.............. </span><span class="val">MECM / Intune Administrator</span></div>
+            <div><span class="label">Company: </span><span class="dots">........... </span><span class="val">HCL Technologies Ltd</span></div>
+            <div><span class="label">Exp: </span><span class="dots">................. </span><span class="val">2.5 years</span></div>
+            <div><span class="label">Host: </span><span class="dots">................ </span><span class="val">Lucknow, India</span></div>
+            <div><span class="label">Degree: </span><span class="dots">............ </span><span class="val">B.Sc.(Hons) DS &amp; AI, IIT Guwahati</span></div>
+            <div><span class="label">CGPA: </span><span class="dots">................ </span><span class="val">8.5</span></div>
+            <div><span class="label">Focus: </span><span class="dots">.............. </span><span class="val">Deep Learning &amp; Computer Vision</span></div>
+            <br/>
+            <div class="sep">————————————————————————————————————</div>
+            <div><span class="label">Languages: </span><span class="dots">........ </span><span class="val">Python, SQL, C, R, PowerShell</span></div>
+            <div><span class="label">ML/AI: </span><span class="dots">.............. </span><span class="val">PyTorch, TensorFlow, OpenCV</span></div>
+            <div><span class="label">Models: </span><span class="dots">............. </span><span class="val">DenseNet-121, ResNet, BERT</span></div>
+            <div><span class="label">Cloud: </span><span class="dots">.............. </span><span class="val">Microsoft Azure, Azure AI</span></div>
+            <div><span class="label">Endpoint: </span><span class="dots">.......... </span><span class="val">MECM, Intune, Autopilot, AD</span></div>
+            <div><span class="label">Tools: </span><span class="dots">.............. </span><span class="val">Git, VS Code, LaTeX, VMware</span></div>
+          </div>
+        </div>
 
-  <!-- Background -->
-  <rect class="bg" width="940" height="580" rx="6"/>
-  <rect class="border" x="0.5" y="0.5" width="939" height="579" rx="6"/>
+        <!-- BOTTOM SECTIONS -->
+        <div class="bottom">
+          <div class="contact-grid">
+            <!-- Contact -->
+            <div class="contact-col">
+              <div><span class="dim">— </span><span class="section-header">Contact</span><span class="dim"> ————————————————————————————————</span></div>
+              <br/>
+              <div><span class="label">Email: </span><span class="dots">......... </span><span class="val">ashutosh-yadav@hcltech.com</span></div>
+              <div><span class="label">LinkedIn: </span><span class="dots">...... </span><span class="val">linkedin.com/in/ashutosh0001</span></div>
+              <div><span class="label">GitHub: </span><span class="dots">........ </span><span class="val">github.com/Ashutosh-yadav0001</span></div>
+              <div><span class="label">Portfolio: </span><span class="dots">..... </span><span class="val">ashutosh-yadav0001.github.io</span></div>
+              <br/>
+              <div class="palette">
+                <div class="palette-box" style="background:#ff5f56"></div>
+                <div class="palette-box" style="background:#27c93f"></div>
+                <div class="palette-box" style="background:#ffbd2e"></div>
+                <div class="palette-box" style="background:#4fd1c5"></div>
+                <div class="palette-box" style="background:#a855f7"></div>
+                <div class="palette-box" style="background:#c9d1d9"></div>
+                <div class="palette-box" style="background:#f0883e"></div>
+              </div>
+              <div class="palette" style="margin-top:4px">
+                <div class="palette-box" style="background:#da3633"></div>
+                <div class="palette-box" style="background:#238636"></div>
+                <div class="palette-box" style="background:#9e6a03"></div>
+                <div class="palette-box" style="background:#2d8c84"></div>
+                <div class="palette-box" style="background:#7c3aed"></div>
+                <div class="palette-box" style="background:#6e7681"></div>
+                <div class="palette-box" style="background:#bd561d"></div>
+              </div>
+            </div>
 
-  <!-- ====== ASCII ART (left side) ====== -->
-  <text class="ascii" x="24" y="36">***+**#*=+*++++++*******+==-:===++++++++++</text>
-  <text class="ascii" x="24" y="52">******##++++++++++++++=++===-==+++++++++++</text>
-  <text class="ascii" x="24" y="68">########*=+++++++++=::::-==+--=========---</text>
-  <text class="ascii" x="24" y="84">########*=------::.       .---========*##=</text>
-  <text class="ascii" x="24" y="100">########*=++++=.   .---:.   :=++++==----==</text>
-  <text class="ascii" x="24" y="116">#########=====-  .+*###**+=: :===-+#+-====</text>
-  <text class="ascii" x="24" y="132">#########=-====..**+==++==+#::==++-===-++=</text>
-  <text class="ascii" x="24" y="148">#########====-=-=#+--=#*--=#*-=*++=====#%*</text>
-  <text class="ascii" x="24" y="164">*********=::-=-++##*++==+++#*==*+++==-+*#*</text>
-  <text class="ascii" x="24" y="180">#####****+::-++*++*--=---:-+**+@@#+===+#@#</text>
-  <text class="ascii" x="24" y="196">*********+-==+*===--=+==+=-+##+#+=-++=+##*</text>
-  <text class="ascii" x="24" y="212">*********+=+===--+=......:=***:.  .====*=-</text>
-  <text class="ascii" x="24" y="228">**********+*+===--*#=---==:+*--:::-=--=*--</text>
-  <text class="ascii" x="24" y="244">*****++++===------:*@*==-:-*+-----==--=**+</text>
-  <text class="ascii" x="24" y="260">***+=----------:::::*##*=+%*:-::-:-:------</text>
-  <text class="ascii" x="24" y="276">**+=---::-:::--:::::=%#%%%#%+:-:::-:.::...</text>
-  <text class="ascii" x="24" y="292">*+=--:::.:..:::::::::#%%#%%%#-:::  ..::...</text>
-  <text class="ascii" x="24" y="308">==--:::....::::::.::.=%##%%#%+:::..:..:...</text>
+            <!-- Certs + Research -->
+            <div class="contact-col">
+              <div><span class="dim">— </span><span class="section-header">Certifications</span><span class="dim"> —————————————————————</span></div>
+              <br/>
+              <div><span class="label">AI-102: </span><span class="dots">.... </span><span class="val">Azure AI Engineer Associate</span></div>
+              <div><span class="label">MD-102: </span><span class="dots">.... </span><span class="val">Endpoint Administrator Associate</span></div>
+              <br/>
+              <div><span class="dim">— </span><span class="section-header">Current Research</span><span class="dim"> ————————————————</span></div>
+              <br/>
+              <div><span class="val">Explainable Medical Imaging</span></div>
+              <div><span class="dim">DenseNet-121 + Bio_ClinicalBERT</span></div>
+              <div><span class="dim">Multimodal Fusion · Pneumonia Detection</span></div>
+              <div><span class="dim">76% Accuracy | 0.82 AUC on MIMIC-CXR</span></div>
+            </div>
+          </div>
+        </div>
 
-  <!-- ====== INFO (right side) ====== -->
-  <!-- Header -->
-  <text class="user" x="390" y="36">ashutosh@yadav</text>
-  <text class="sep" x="390" y="52">——————————————————————————————————————</text>
-
-  <!-- Basic Info -->
-  <text class="label" x="390" y="72">Role:</text>
-  <text class="dots" x="442" y="72"> .............. </text>
-  <text class="value" x="557" y="72">MECM / Intune Administrator</text>
-
-  <text class="label" x="390" y="88">Company:</text>
-  <text class="dots" x="460" y="88"> ........... </text>
-  <text class="value" x="557" y="88">HCL Technologies Ltd</text>
-
-  <text class="label" x="390" y="104">Exp:</text>
-  <text class="dots" x="430" y="104"> ................. </text>
-  <text class="value" x="557" y="104">2.5 years</text>
-
-  <text class="label" x="390" y="120">Host:</text>
-  <text class="dots" x="442" y="120"> .............. </text>
-  <text class="value" x="557" y="120">Lucknow, India</text>
-
-  <text class="label" x="390" y="136">Degree:</text>
-  <text class="dots" x="454" y="136"> ............ </text>
-  <text class="value" x="557" y="136">B.Sc.(Hons) DS &amp; AI, IIT Guwahati</text>
-
-  <text class="label" x="390" y="152">CGPA:</text>
-  <text class="dots" x="442" y="152"> .............. </text>
-  <text class="value" x="557" y="152">8.5</text>
-
-  <text class="label" x="390" y="168">Focus:</text>
-  <text class="dots" x="448" y="168"> ............. </text>
-  <text class="value" x="557" y="168">Deep Learning &amp; Computer Vision</text>
-
-  <!-- Separator -->
-  <text class="sep" x="390" y="192">——————————————————————————————————————</text>
-
-  <!-- Languages / Skills -->
-  <text class="label" x="390" y="212">Languages:</text>
-  <text class="dots" x="478" y="212"> ........ </text>
-  <text class="value" x="557" y="212">Python, SQL, C, R, PowerShell</text>
-
-  <text class="label" x="390" y="228">ML/AI:</text>
-  <text class="dots" x="448" y="228"> ............. </text>
-  <text class="value" x="557" y="228">PyTorch, TensorFlow, OpenCV</text>
-
-  <text class="label" x="390" y="244">Models:</text>
-  <text class="dots" x="454" y="244"> ............ </text>
-  <text class="value" x="557" y="244">DenseNet-121, ResNet, BERT</text>
-
-  <text class="label" x="390" y="260">Cloud:</text>
-  <text class="dots" x="448" y="260"> ............. </text>
-  <text class="value" x="557" y="260">Microsoft Azure, Azure AI</text>
-
-  <text class="label" x="390" y="276">Endpoint:</text>
-  <text class="dots" x="472" y="276"> ......... </text>
-  <text class="value" x="557" y="276">MECM, Intune, Autopilot, AD</text>
-
-  <text class="label" x="390" y="292">Tools:</text>
-  <text class="dots" x="448" y="292"> ............. </text>
-  <text class="value" x="557" y="292">Git, VS Code, LaTeX, VMware</text>
-
-  <!-- ====== Contact Section ====== -->
-  <text class="dim" x="24" y="340">—</text>
-  <text class="section" x="36" y="340">Contact</text>
-  <text class="dim" x="106" y="340">——————————————————————————————————————————————————————————————————</text>
-
-  <text class="label" x="24" y="364">Email:</text>
-  <text class="dots" x="78" y="364"> ............ </text>
-  <text class="value" x="186" y="364">ashutosh-yadav@hcltech.com</text>
-
-  <text class="label" x="24" y="380">LinkedIn:</text>
-  <text class="dots" x="102" y="380"> ......... </text>
-  <text class="value" x="186" y="380">linkedin.com/in/ashutosh0001</text>
-
-  <text class="label" x="24" y="396">GitHub:</text>
-  <text class="dots" x="90" y="396"> ........... </text>
-  <text class="value" x="186" y="396">github.com/Ashutosh-yadav0001</text>
-
-  <text class="label" x="24" y="412">Portfolio:</text>
-  <text class="dots" x="108" y="412"> ........ </text>
-  <text class="value" x="186" y="412">ashutosh-yadav0001.github.io/my_portfolio</text>
-
-  <!-- ====== Certifications Section ====== -->
-  <text class="dim" x="520" y="340">—</text>
-  <text class="section" x="532" y="340">Certifications</text>
-  <text class="dim" x="652" y="340">——————————————————————————————</text>
-
-  <text class="label" x="520" y="364">AI-102:</text>
-  <text class="dots" x="580" y="364"> .... </text>
-  <text class="value" x="616" y="364">Azure AI Engineer Associate</text>
-
-  <text class="label" x="520" y="380">MD-102:</text>
-  <text class="dots" x="580" y="380"> .... </text>
-  <text class="value" x="616" y="380">Endpoint Administrator Associate</text>
-
-  <!-- ====== Research Section ====== -->
-  <text class="dim" x="520" y="410">—</text>
-  <text class="section" x="532" y="410">Current Research</text>
-  <text class="dim" x="666" y="410">————————————————————————</text>
-
-  <text class="value" x="520" y="434">Explainable Medical Imaging</text>
-  <text class="dim" x="520" y="450">DenseNet-121 + Bio_ClinicalBERT</text>
-  <text class="dim" x="520" y="466">Multimodal Fusion for Pneumonia Detection</text>
-  <text class="dim" x="520" y="482">76% Accuracy | 0.82 AUC on MIMIC-CXR</text>
-
-  <!-- ====== Color palette ====== -->
-  <rect x="24" y="436" width="28" height="14" rx="1" fill="#ff5f56"/>
-  <rect x="56" y="436" width="28" height="14" rx="1" fill="#27c93f"/>
-  <rect x="88" y="436" width="28" height="14" rx="1" fill="#ffbd2e"/>
-  <rect x="120" y="436" width="28" height="14" rx="1" fill="#4fd1c5"/>
-  <rect x="152" y="436" width="28" height="14" rx="1" fill="#a855f7"/>
-  <rect x="184" y="436" width="28" height="14" rx="1" fill="#c9d1d9"/>
-  <rect x="216" y="436" width="28" height="14" rx="1" fill="#f0883e"/>
-
-  <rect x="24" y="454" width="28" height="14" rx="1" fill="#da3633"/>
-  <rect x="56" y="454" width="28" height="14" rx="1" fill="#238636"/>
-  <rect x="88" y="454" width="28" height="14" rx="1" fill="#9e6a03"/>
-  <rect x="120" y="454" width="28" height="14" rx="1" fill="#2d8c84"/>
-  <rect x="152" y="454" width="28" height="14" rx="1" fill="#7c3aed"/>
-  <rect x="184" y="454" width="28" height="14" rx="1" fill="#6e7681"/>
-  <rect x="216" y="454" width="28" height="14" rx="1" fill="#bd561d"/>
-
-  <!-- ====== Bottom prompt ====== -->
-  <text class="prompt-user" x="24" y="540">ashutosh@portfolio:~$</text>
-  <text class="prompt-text" x="210" y="540">echo "Open to DS/AI opportunities"</text>
+        <div class="prompt">
+          <span class="user">ashutosh@portfolio</span><span class="sep">:</span><span class="val">~$ </span><span class="val">echo "</span><span class="green">Open to DS/AI opportunities</span><span class="val">"</span>
+        </div>
+      </div>
+    </div>
+  </foreignObject>
 </svg>
